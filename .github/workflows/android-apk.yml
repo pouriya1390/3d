@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - seismo-apk-build
-    paths:
-      - "**"
-      - ".github/workflows/android-apk.yml"
   workflow_dispatch:
 
 permissions:
