@@ -44,8 +44,7 @@ jobs:
           fi
           echo "$(dirname "$SDKMANAGER")" >> "$GITHUB_PATH"
           yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
-          "$SDKMANAGER" --list --channel=3 | grep -E "platforms;android-[0-9]+" | tail -n 30 || true
-          "$SDKMANAGER" --channel=3 --install "platforms;android-36"
+          "$SDKMANAGER" --install "platforms;android-36"
 
       - name: Prepare Gradle wrapper
         run: |
