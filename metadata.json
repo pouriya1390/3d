@@ -1,0 +1,6 @@
+{
+  "name": "SEISMO 3D",
+  "description": "آزمایشگاه سه‌بعدی زمین‌لرزه — Explore Earth's internal layers, interactive P/S/Surface seismic waves, live seismograph analysis, and guided scientific missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
